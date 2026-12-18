@@ -1,7 +1,7 @@
 # Connect Four AI
 
 Several AI players compete at Connect Four, and a tournament runner measures them.
-Status: step 1 of 7 (specification and agent interface).
+Status: step 2 of 7 (game rules and win detection done).
 
 ## Specification
 - **Input:** board state, chosen agent, difficulty (search depth)
