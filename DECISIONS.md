@@ -6,3 +6,5 @@
 | 2 | Board stored as a tuple of tuples (immutable) | AI search tries moves without damaging the real board | List of lists | Slightly slower copying, far fewer bugs |
 | 3 | `drop` returns a NEW board and raises an error on illegal moves | Search code stays simple and illegal moves cannot slip through silently | Changing the board in place | More memory used |
 | 4 | Every player follows one `Agent` interface | Any two players can compete without changing game code (PEAS) | Separate code per player | Small amount of extra structure |
+| 5 | Two baselines: random and greedy (one move ahead) | The brief requires comparison against a simpler method | Only a random player | Greedy is a harder, fairer baseline |
+| 6 | Random player takes a seed | Tournaments must give repeatable results | Unseeded randomness | None worth noting |

@@ -12,3 +12,8 @@ Current state (step 2). This file grows as components are added.
 
 - `connect4/agent.py`: board representation, legal moves, `Agent` interface
 - `connect4/game.py`: dropping discs, winner detection, draw detection
+
+## Step 3 additions
+- `connect4/players/random_player.py`: random legal column (seeded)
+- `connect4/players/greedy_player.py`: win now, else block, else centre-most column
+- `connect4/match.py`: `play_game(first, second)` returns the winner (or 0 for a draw)
