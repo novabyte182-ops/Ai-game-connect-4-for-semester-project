@@ -1,7 +1,7 @@
 # Connect Four AI
 
 Several AI players compete at Connect Four, and a tournament runner measures them.
-Status: step 3 of 7 (baseline players done).
+Status: step 4 of 7 (minimax done).
 
 ## Specification
 - **Input:** board state, chosen agent, difficulty (search depth)
