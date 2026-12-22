@@ -1,0 +1,27 @@
+{
+  "games_per_row": 40,
+  "opponent": "alphabeta-d3 with random moves",
+  "expectimax_model_epsilon": 0.5,
+  "rows": [
+    {
+      "opponent_random_rate": 0.0,
+      "minimax": 0.525,
+      "expectimax": 0.275
+    },
+    {
+      "opponent_random_rate": 0.25,
+      "minimax": 0.75,
+      "expectimax": 0.675
+    },
+    {
+      "opponent_random_rate": 0.5,
+      "minimax": 0.9,
+      "expectimax": 0.875
+    },
+    {
+      "opponent_random_rate": 0.75,
+      "minimax": 0.95,
+      "expectimax": 0.975
+    }
+  ]
+}

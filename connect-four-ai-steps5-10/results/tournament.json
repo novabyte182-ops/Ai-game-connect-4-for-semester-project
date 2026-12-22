@@ -1,0 +1,159 @@
+{
+  "seed": 42,
+  "games_per_pair": 30,
+  "opening_plies": 2,
+  "standings": [
+    {
+      "player": "alphabeta-d4",
+      "games": 240,
+      "wins": 213,
+      "losses": 24,
+      "draws": 3,
+      "win_rate": 0.894,
+      "avg_ms_per_move": 16.306,
+      "avg_states_per_move": 251.5
+    },
+    {
+      "player": "minimax-d3",
+      "games": 240,
+      "wins": 162,
+      "losses": 71,
+      "draws": 7,
+      "win_rate": 0.69,
+      "avg_ms_per_move": 16.988,
+      "avg_states_per_move": 267.6
+    },
+    {
+      "player": "expectimax-d3",
+      "games": 240,
+      "wins": 128,
+      "losses": 99,
+      "draws": 13,
+      "win_rate": 0.56,
+      "avg_ms_per_move": 16.23,
+      "avg_states_per_move": 270.8
+    },
+    {
+      "player": "greedy",
+      "games": 240,
+      "wins": 79,
+      "losses": 152,
+      "draws": 9,
+      "win_rate": 0.348,
+      "avg_ms_per_move": 0.267,
+      "avg_states_per_move": 0.0
+    },
+    {
+      "player": "random",
+      "games": 240,
+      "wins": 2,
+      "losses": 238,
+      "draws": 0,
+      "win_rate": 0.008,
+      "avg_ms_per_move": 0.006,
+      "avg_states_per_move": 0.0
+    }
+  ],
+  "head_to_head": {
+    "greedy vs random": {
+      "wins": 58,
+      "losses": 2,
+      "draws": 0
+    },
+    "random vs greedy": {
+      "wins": 2,
+      "losses": 58,
+      "draws": 0
+    },
+    "minimax-d3 vs random": {
+      "wins": 60,
+      "losses": 0,
+      "draws": 0
+    },
+    "random vs minimax-d3": {
+      "wins": 0,
+      "losses": 60,
+      "draws": 0
+    },
+    "alphabeta-d4 vs random": {
+      "wins": 60,
+      "losses": 0,
+      "draws": 0
+    },
+    "random vs alphabeta-d4": {
+      "wins": 0,
+      "losses": 60,
+      "draws": 0
+    },
+    "expectimax-d3 vs random": {
+      "wins": 60,
+      "losses": 0,
+      "draws": 0
+    },
+    "random vs expectimax-d3": {
+      "wins": 0,
+      "losses": 60,
+      "draws": 0
+    },
+    "minimax-d3 vs greedy": {
+      "wins": 54,
+      "losses": 4,
+      "draws": 2
+    },
+    "greedy vs minimax-d3": {
+      "wins": 4,
+      "losses": 54,
+      "draws": 2
+    },
+    "alphabeta-d4 vs greedy": {
+      "wins": 60,
+      "losses": 0,
+      "draws": 0
+    },
+    "greedy vs alphabeta-d4": {
+      "wins": 0,
+      "losses": 60,
+      "draws": 0
+    },
+    "greedy vs expectimax-d3": {
+      "wins": 17,
+      "losses": 36,
+      "draws": 7
+    },
+    "expectimax-d3 vs greedy": {
+      "wins": 36,
+      "losses": 17,
+      "draws": 7
+    },
+    "alphabeta-d4 vs minimax-d3": {
+      "wins": 40,
+      "losses": 19,
+      "draws": 1
+    },
+    "minimax-d3 vs alphabeta-d4": {
+      "wins": 19,
+      "losses": 40,
+      "draws": 1
+    },
+    "minimax-d3 vs expectimax-d3": {
+      "wins": 29,
+      "losses": 27,
+      "draws": 4
+    },
+    "expectimax-d3 vs minimax-d3": {
+      "wins": 27,
+      "losses": 29,
+      "draws": 4
+    },
+    "alphabeta-d4 vs expectimax-d3": {
+      "wins": 53,
+      "losses": 5,
+      "draws": 2
+    },
+    "expectimax-d3 vs alphabeta-d4": {
+      "wins": 5,
+      "losses": 53,
+      "draws": 2
+    }
+  }
+}

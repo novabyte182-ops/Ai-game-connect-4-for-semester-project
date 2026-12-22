@@ -1,0 +1,6 @@
+player,games,wins,losses,draws,win_rate,avg_ms_per_move,avg_states_per_move
+alphabeta-d4,240,213,24,3,0.894,16.306,251.5
+minimax-d3,240,162,71,7,0.69,16.988,267.6
+expectimax-d3,240,128,99,13,0.56,16.23,270.8
+greedy,240,79,152,9,0.348,0.267,0.0
+random,240,2,238,0,0.008,0.006,0.0
