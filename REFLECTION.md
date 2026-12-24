@@ -28,4 +28,4 @@
 - Use bitboards for faster move generation.
 
 ## In my own words
-The hardest part was debugging edge cases and deciding which experiment results were trustworthy. The AI-assisted workflow helped me produce a complete project quickly, but it also generated plausible assumptions that had to be tested; the minimax heuristic and expectimax opponent model were both cases where the initial idea did not match the evidence. I learned to verify every important claim with tests, reproducible seeds, and recorded results instead of relying on the generated explanation. If I repeated the project, I would define the test matrix and benchmark questions before implementing each feature.
+[STUDENT TO COMPLETE: 3 to 5 sentences in your own words about what you found hardest, how the AI workflow helped or misled you, and what you would do differently]

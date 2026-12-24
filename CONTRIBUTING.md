@@ -19,4 +19,5 @@ This project was completed **individually** (solo work approved by the course in
 ## Individual responsibility
 Zain is responsible for the whole system and can explain any file, including the AI-generated parts.
 
-I reviewed the game rules, search players, tournament code, and tests line by line. I corrected the invalid-depth, full-board, and zero-game tournament behaviour, and I checked that the documented commands and results match the implementation. I can explain the game-rule layer and alpha-beta search most confidently because I traced their data flow, compared their answers with other implementations, and tested their edge cases.
+The invalid-depth, full-board and zero-game tournament problems were found and fixed by the Claude assistant during AI-assisted development; see tests/test_edge_cases.py and REFLECTION.md.
+[STUDENT TO COMPLETE: in your own words, which parts you reviewed, changed or can explain best]
