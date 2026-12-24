@@ -17,6 +17,21 @@ def legal_moves(board: Board) -> list[int]:
     return [col for col in range(COLS) if board[0][col] == EMPTY]
 
 
+def require_moves(board: Board) -> list[int]:
+    """Legal moves, or a clear error when the board is full (so no player can be asked to move)."""
+    moves = legal_moves(board)
+    if not moves:
+        raise ValueError("No legal moves: the board is full")
+    return moves
+
+
+def require_depth(depth: int) -> int:
+    """Search depth must be at least 1; zero or less would never stop searching."""
+    if depth < 1:
+        raise ValueError("depth must be at least 1")
+    return depth
+
+
 class Agent(ABC):
     name = "agent"
 
