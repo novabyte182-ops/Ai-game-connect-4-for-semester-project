@@ -1,0 +1,182 @@
+Random opening columns: [2, 5]
+
+. . . . . . .
+. . . . . . .
+. . . . . . .
+. . . . . . .
+. . . . . . .
+. X . . O . .
+1 2 3 4 5 6 7
+
+Move 3: alphabeta (X) plays column 4 (checked 180 positions)
+. . . . . . .
+. . . . . . .
+. . . . . . .
+. . . . . . .
+. . . . . . .
+. X . X O . .
+1 2 3 4 5 6 7
+
+Move 4: greedy (O) plays column 4
+. . . . . . .
+. . . . . . .
+. . . . . . .
+. . . . . . .
+. . . O . . .
+. X . X O . .
+1 2 3 4 5 6 7
+
+Move 5: alphabeta (X) plays column 4 (checked 304 positions)
+. . . . . . .
+. . . . . . .
+. . . . . . .
+. . . X . . .
+. . . O . . .
+. X . X O . .
+1 2 3 4 5 6 7
+
+Move 6: greedy (O) plays column 4
+. . . . . . .
+. . . . . . .
+. . . O . . .
+. . . X . . .
+. . . O . . .
+. X . X O . .
+1 2 3 4 5 6 7
+
+Move 7: alphabeta (X) plays column 5 (checked 557 positions)
+. . . . . . .
+. . . . . . .
+. . . O . . .
+. . . X . . .
+. . . O X . .
+. X . X O . .
+1 2 3 4 5 6 7
+
+Move 8: greedy (O) plays column 4
+. . . . . . .
+. . . O . . .
+. . . O . . .
+. . . X . . .
+. . . O X . .
+. X . X O . .
+1 2 3 4 5 6 7
+
+Move 9: alphabeta (X) plays column 3 (checked 535 positions)
+. . . . . . .
+. . . O . . .
+. . . O . . .
+. . . X . . .
+. . . O X . .
+. X X X O . .
+1 2 3 4 5 6 7
+
+Move 10: greedy (O) plays column 1
+. . . . . . .
+. . . O . . .
+. . . O . . .
+. . . X . . .
+. . . O X . .
+O X X X O . .
+1 2 3 4 5 6 7
+
+Move 11: alphabeta (X) plays column 2 (checked 476 positions)
+. . . . . . .
+. . . O . . .
+. . . O . . .
+. . . X . . .
+. X . O X . .
+O X X X O . .
+1 2 3 4 5 6 7
+
+Move 12: greedy (O) plays column 4
+. . . O . . .
+. . . O . . .
+. . . O . . .
+. . . X . . .
+. X . O X . .
+O X X X O . .
+1 2 3 4 5 6 7
+
+Move 13: alphabeta (X) plays column 3 (checked 194 positions)
+. . . O . . .
+. . . O . . .
+. . . O . . .
+. . . X . . .
+. X X O X . .
+O X X X O . .
+1 2 3 4 5 6 7
+
+Move 14: greedy (O) plays column 3
+. . . O . . .
+. . . O . . .
+. . . O . . .
+. . O X . . .
+. X X O X . .
+O X X X O . .
+1 2 3 4 5 6 7
+
+Move 15: alphabeta (X) plays column 3 (checked 176 positions)
+. . . O . . .
+. . . O . . .
+. . X O . . .
+. . O X . . .
+. X X O X . .
+O X X X O . .
+1 2 3 4 5 6 7
+
+Move 16: greedy (O) plays column 6
+. . . O . . .
+. . . O . . .
+. . X O . . .
+. . O X . . .
+. X X O X . .
+O X X X O O .
+1 2 3 4 5 6 7
+
+Move 17: alphabeta (X) plays column 3 (checked 222 positions)
+. . . O . . .
+. . X O . . .
+. . X O . . .
+. . O X . . .
+. X X O X . .
+O X X X O O .
+1 2 3 4 5 6 7
+
+Move 18: greedy (O) plays column 3
+. . O O . . .
+. . X O . . .
+. . X O . . .
+. . O X . . .
+. X X O X . .
+O X X X O O .
+1 2 3 4 5 6 7
+
+Move 19: alphabeta (X) plays column 7 (checked 267 positions)
+. . O O . . .
+. . X O . . .
+. . X O . . .
+. . O X . . .
+. X X O X . .
+O X X X O O X
+1 2 3 4 5 6 7
+
+Move 20: greedy (O) plays column 5
+. . O O . . .
+. . X O . . .
+. . X O . . .
+. . O X O . .
+. X X O X . .
+O X X X O O X
+1 2 3 4 5 6 7
+
+Move 21: alphabeta (X) plays column 5 (checked 48 positions)
+. . O O . . .
+. . X O . . .
+. . X O X . .
+. . O X O . .
+. X X O X . .
+O X X X O O X
+1 2 3 4 5 6 7
+
+Winner: alphabeta (X)

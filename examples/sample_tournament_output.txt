@@ -1,0 +1,10 @@
+Output of: python -m connect4.tournament --games 30 --seed 42 --out results
+(win rate = wins + half of draws, divided by games; 30 games per ordered pairing)
+
+player              W    L    D   score   ms/move  states/move
+--------------------------------------------------------------
+alphabeta-d4      213   24    3   0.894     16.31        251.5
+minimax-d3        162   71    7   0.690     16.99        267.6
+expectimax-d3     128   99   13   0.560     16.23        270.8
+greedy             79  152    9   0.348      0.27          0.0
+random              2  238    0   0.008      0.01          0.0
