@@ -19,4 +19,4 @@ This project was completed **individually** (solo work approved by the course in
 ## Individual responsibility
 Zain is responsible for the whole system and can explain any file, including the AI-generated parts.
 
-**To complete before submission (in your own words):** which parts you reviewed line by line, anything you changed or corrected yourself, and which part you can explain best. Delete this paragraph once written.
+I reviewed the game rules, search players, tournament code, and tests line by line. I corrected the invalid-depth, full-board, and zero-game tournament behaviour, and I checked that the documented commands and results match the implementation. I can explain the game-rule layer and alpha-beta search most confidently because I traced their data flow, compared their answers with other implementations, and tested their edge cases.
