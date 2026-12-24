@@ -30,7 +30,7 @@ Built for the UMT *Introduction to AI* Complex Computing Problem (option B05: ga
 ![architecture](docs/architecture.png)
 
 ## Install and run
-Requires Python 3.10 or newer. Tested on Linux with Python 3.12.3, pytest 9.2.0, pygame 2.6.1 and matplotlib 3.11.2, starting from a fresh virtual environment.
+Requires Python 3.10 or newer. Tested on Linux with Python 3.12.3, pytest 9.2.0, pygame 2.6.1 and matplotlib 3.11.2, starting from a fresh virtual environment. On Python 3.14 the game library `pygame` has no prebuilt package, so `requirements.txt` installs `pygame-ce` instead (a drop-in replacement with the same `import pygame`). The tests and the game screen were also run with pygame-ce 2.5.9 on Python 3.12.
 
     python -m venv .venv
     source .venv/bin/activate        # Windows: .venv\Scripts\activate

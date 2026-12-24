@@ -24,3 +24,4 @@
 | 20 | Command-line demo next to the Pygame screen | The brief accepts a CLI; it also works on any machine and is easy to record | Screen only | One more file to maintain |
 | 21 | Architecture diagram drawn from code (matplotlib), saved as PNG | Always viewable in the ZIP and on GitHub, no extra tools | Hand-drawn or Mermaid | Must be redrawn if the structure changes |
 | 22 | Personal sections of CONTRIBUTING.md and REFLECTION.md left for the student to write | The viva checks the student's own understanding and AI usage | Writing everything for the student | Must be completed before submission |
+| 23 | Install `pygame-ce` on Python 3.14 and newer, using environment markers in requirements.txt | `pygame` 2.6.1 has no prebuilt package for Python 3.14 and fails to build, as seen in a GitHub Codespace | Pinning an older Python | pygame-ce is a community fork; it has the same API for everything this project uses |
