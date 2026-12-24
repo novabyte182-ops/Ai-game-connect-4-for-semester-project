@@ -1,3 +1,0 @@
-pytest>=8
-pygame>=2.6
-matplotlib>=3.8
